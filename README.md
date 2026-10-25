@@ -19,6 +19,8 @@ All 11 original Markdown files are preserved in `recipes/`, with their photo lin
 
 The supplied protein pancake card is the 14th record, with both regular-flour and oat variants together. Each variant serves 2. The original image is preserved in `public/photos/protein-pancakes-source.png`, with its transcription in `recipes/protein-pancakes.md`. Neither cooking instructions nor nutrition were supplied on that card.
 
+The supplied Raffaello protein cake card is the 15th record. Its original Slovak image is preserved in `public/photos/raffaello-protein-cake-source.jpg` and used directly as the displayed card, with an English transcription in `recipes/raffaello-protein-cake.md`. It makes 12 pieces in a 20 × 30 cm tin. `providedNutrition` retains the image’s whole-cake and per-piece values, including its rounding.
+
 - `src/data/recipes.json` — recipe text, ingredient quantities, serving sizes, and nutrition assumptions.
 - `src/data/ingredient-nutrition.json` — nutrient profiles per 100 g, with individual food IDs and source URLs.
 - `src/data/nutrition.json` — calculated per-serving and whole-batch calories, protein, carbohydrate, and fat.

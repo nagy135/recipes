@@ -224,5 +224,19 @@
         }
       }
     }
+  },
+  "raffaello-protein-cake": {
+    "perServing": {
+      "calories": 194,
+      "protein": 11.3,
+      "carbs": 20.2,
+      "fat": 6.9
+    },
+    "batch": {
+      "calories": 2318,
+      "protein": 136,
+      "carbs": 243,
+      "fat": 83
+    }
   }
 }

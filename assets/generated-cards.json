@@ -151,5 +151,12 @@
     "generatorOutput": "exec-e968ff73-9c32-46c1-ad6e-147111f25379.png",
     "promptFile": "assets/protein-pancakes-portrait-prompt.txt",
     "promptHash": "7748cf3ef0fe69f3d1c9df99296be039462fe86e175047e13837eaa5a91a76f8"
+  },
+  "raffaello-protein-cake": {
+    "providedBy": "user",
+    "card": "public/recipe-cards/raffaello-protein-cake.jpg",
+    "thumbnail": "public/recipe-cards/raffaello-protein-cake-small.jpg",
+    "providedCard": "public/photos/raffaello-protein-cake-source.jpg",
+    "contentHash": "39b126c3b894cd3448624d5476030e2337dd2650e80d7dfcae05f3f3001b5f89"
   }
 }

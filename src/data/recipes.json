@@ -282,5 +282,99 @@
       "url": "https://www.arlafoods.co.uk/brands/arla-skyr/natural-450g/"
     }
   ]
+},
+{
+  "id": "raffaello-protein-cake",
+  "title": "Raffaello protein cake",
+  "category": "Sweet treats",
+  "source": "raffaello-protein-cake.md",
+  "photo": "raffaello-protein-cake-source.jpg",
+  "time": "25 min prep · 20–25 min bake + cooling & 3–4 h chill",
+  "accent": "sand",
+  "description": "A banana sponge with coconut cream and a white chocolate glaze, finished with Raffaello and shredded coconut. Makes 12 pieces in a 20 × 30 cm tin.",
+  "ingredients": [
+    {
+      "title": "Banana sponge",
+      "items": [
+        "165 g bananas (2 bananas)",
+        "70 g wholemeal spelt flour",
+        "20 g plain flour",
+        "2 eggs",
+        "30 g vanilla protein powder",
+        "20 g erythritol",
+        "½ tsp baking powder / baking soda",
+        "A pinch of vanilla (optional)"
+      ]
+    },
+    {
+      "title": "Coconut cream",
+      "items": [
+        "290 g low-fat quark (Magerquark)",
+        "160 g plain skyr (Milbona)",
+        "20 g icing sugar",
+        "30 g vanilla protein powder",
+        "37 g shredded coconut",
+        "4 Raffaello (40 g), crushed"
+      ]
+    },
+    {
+      "title": "White chocolate glaze",
+      "items": [
+        "50 g white chocolate",
+        "5 g coconut oil",
+        "5 drops Flavor Drops Coconut",
+        "A pinch of vanilla bean"
+      ]
+    },
+    {
+      "title": "Decoration",
+      "items": [
+        "2 Raffaello, halved",
+        "A little shredded coconut for the edges (amount not specified)"
+      ]
+    }
+  ],
+  "method": [
+    {
+      "title": "Instructions",
+      "steps": [
+        "Mash the bananas with a fork. Add the eggs, both flours, protein powder, erythritol, baking powder, and optional vanilla. Mix well.",
+        "Pour the batter into a 20 × 30 cm tin lined with baking paper. Bake at 180°C for about 20–25 minutes. Leave to cool completely.",
+        "In a bowl, mix the quark, skyr, icing sugar, protein powder, shredded coconut, and 4 crushed Raffaello until well combined.",
+        "Spread the coconut cream evenly over the cooled sponge.",
+        "Melt the white chocolate with the coconut oil. Stir in 5 drops of Flavor Drops Coconut and a pinch of vanilla.",
+        "Pour the glaze over the cream and spread evenly. Place the 2 halved Raffaello on top and sprinkle shredded coconut around the edges.",
+        "Refrigerate for at least 3–4 hours, ideally overnight. Cut into 12 equal pieces."
+      ]
+    }
+  ],
+  "notes": [
+    "The supplied Slovak recipe card is preserved as the image card; this text is an English transcription.",
+    "The ingredient list gives baking powder / baking soda as alternatives; the method on the card uses baking powder."
+  ],
+  "servings": 12,
+  "servingLabel": "1 piece · ¹⁄₁₂ cake",
+  "assumptions": [
+    "Yield from the supplied recipe card: 12 equal pieces from a 20 × 30 cm tin.",
+    "Nutrition is transcribed from the supplied card, rather than recalculated from ingredient weights.",
+    "The printed values are preserved: 2,318 kcal for the whole cake and 194 kcal per piece. The printed per-piece values do not multiply exactly to the printed batch totals; both are preserved as supplied."
+  ],
+  "providedCard": "public/photos/raffaello-protein-cake-source.jpg",
+  "cardWidth": 1024,
+  "cardHeight": 1536,
+  "providedNutrition": {
+    "perServing": {
+      "calories": 194,
+      "protein": 11.3,
+      "carbs": 20.2,
+      "fat": 6.9
+    },
+    "batch": {
+      "calories": 2318,
+      "protein": 136,
+      "carbs": 243,
+      "fat": 83
+    }
+  }
 }
 ]
