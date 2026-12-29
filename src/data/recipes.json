@@ -106,58 +106,77 @@
   "category": "Sweet treats",
   "source": "kaiserschmarrn.md",
   "photo": null,
-  "time": "Cooking time not supplied",
+  "time": "20 min",
   "accent": "ochre",
-  "description": "Austrian shredded pancake with raisins, served with cranberry compote or jam. A two-egg recipe.",
+  "description": "A Viennese torn pancake with a fluffy centre, crisp caramelized edges and a dusting of icing sugar.",
   "ingredients": [
     {
-      "title": "Pancake",
+      "title": "Batter",
       "items": [
-        "267 ml milk",
-        "2 eggs",
-        "160 g semi-coarse wheat flour",
-        "2 tsp sugar",
-        "4 tsp raisins",
-        "⅔ tsp rum",
-        "33 g butter"
+        "3 medium eggs, separated",
+        "150 g whole milk",
+        "90 g fine plain wheat flour",
+        "9 g vanilla sugar",
+        "½ tsp finely grated lemon zest",
+        "1 pinch of salt",
+        "22.5 g caster sugar"
       ]
     },
     {
-      "title": "To cook and serve",
+      "title": "To cook and finish",
       "items": [
-        "Oil for frying (amount not specified)",
-        "Cranberry compote or jam of your choice (amount not specified)",
-        "Pine nuts or walnuts (optional; amount not specified)"
+        "60 g unsalted butter",
+        "22.5 g caster sugar",
+        "7.5 g icing sugar"
       ]
     }
   ],
-  "method": [],
-  "notes": [
-    "The supplied recipe card gives ingredients and estimated nutrition, but no cooking instructions."
-  ],
-  "servings": 2,
-  "servingLabel": "½ recipe · 1 of 2 portions",
-  "assumptions": [
-    "Nutrition estimates are copied from the supplied recipe card: one serving is half of the two-egg recipe.",
-    "Assumes whole milk, 2 large eggs, and about 13 g raisins. Excludes frying oil, jam, nuts, and icing sugar.",
-    "The supplied card rounds half-recipe carbs to 72 g and full-recipe carbs to 145 g; those printed values are preserved."
-  ],
-  "providedCard": "public/photos/kaiserschmarrn-source.png",
-  "nutritionRounding": 1,
-  "providedNutrition": {
-    "perServing": {
-      "calories": 590,
-      "protein": 20,
-      "carbs": 72,
-      "fat": 24
-    },
-    "batch": {
-      "calories": 1180,
-      "protein": 40,
-      "carbs": 145,
-      "fat": 48
+  "method": [
+    {
+      "title": "Instructions",
+      "steps": [
+        "Whisk the yolks, milk, flour, vanilla sugar and lemon zest until smooth.",
+        "Beat the whites with the salt and 22.5 g caster sugar to soft peaks. Gently fold into the batter.",
+        "Melt 40 g butter in a 28 cm frying pan over medium heat. Pour in the batter and cook until golden underneath.",
+        "Divide into quarters, flip and cook until set. Tear into uneven pieces with two spatulas.",
+        "Clear the centre of the pan. Add the remaining 20 g butter and 22.5 g caster sugar. Once amber, toss the pieces in the caramel.",
+        "Dust with icing sugar and serve immediately."
+      ]
     }
-  }
+  ],
+  "notes": [],
+  "servings": 2,
+  "servingLabel": "1 portion · ½ batch",
+  "assumptions": [
+    "Assumes 150 g of egg without shells and counts all the butter.",
+    "Vanilla sugar counts as sugar. Lemon zest and salt are excluded."
+  ],
+  "nutritionInputs": [
+    [
+      "egg",
+      150
+    ],
+    [
+      "milk",
+      150
+    ],
+    [
+      "flour",
+      90
+    ],
+    [
+      "sugar",
+      54
+    ],
+    [
+      "butter",
+      60
+    ],
+    [
+      "icingSugar",
+      7.5
+    ]
+  ]
 },
 {
   "id": "protein-pancakes",

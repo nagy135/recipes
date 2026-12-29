@@ -1,36 +1,45 @@
-![Kaiserschmarrn recipe card](../public/photos/kaiserschmarrn-source.png)
+![Kaiserschmarrn recipe card](../public/recipe-cards/kaiserschmarrn.jpg)
 
 # Kaiserschmarrn
 
-Austrian shredded pancake. Recipe scaled to 2 eggs; quantities rounded.
+2 portions · 20 min
 
-## Ingredients
+A Viennese torn pancake with a fluffy centre, crisp caramelized edges and a dusting of icing sugar.
 
-- 267 ml milk
-- 2 eggs
-- 160 g semi-coarse wheat flour
-- 2 tsp sugar
-- 4 tsp raisins
-- ⅔ tsp rum
-- 33 g butter
+## Batter
 
-## To cook and serve
+- 3 medium eggs, separated
+- 150 g whole milk
+- 90 g fine plain wheat flour
+- 9 g vanilla sugar
+- ½ tsp finely grated lemon zest
+- 1 pinch of salt
+- 22.5 g caster sugar
 
-- Oil for frying
-- Cranberry compote or jam of your choice
-- Pine nuts or walnuts (optional)
+## To cook and finish
+
+- 60 g unsalted butter
+- 22.5 g caster sugar
+- 7.5 g icing sugar
 
 ## Instructions
 
-The supplied image does not include cooking instructions.
+1. Whisk the yolks, milk, flour, vanilla sugar and lemon zest until smooth.
+2. Beat the whites with the salt and 22.5 g caster sugar to soft peaks. Gently fold into the batter.
+3. Melt 40 g butter in a 28 cm frying pan over medium heat. Pour in the batter and cook until golden underneath.
+4. Divide into quarters, flip and cook until set. Tear into uneven pieces with two spatulas.
+5. Clear the centre of the pan. Add the remaining 20 g butter and 22.5 g caster sugar. Once amber, toss the pieces in the caramel.
+6. Dust with icing sugar and serve immediately.
 
-## Estimated nutrition, as printed on the supplied card
+## Estimated nutrition
 
-| Metric | Full recipe | Half recipe |
-| --- | --- | --- |
-| Calories | 1,180 kcal | 590 kcal |
-| Protein | 40 g | 20 g |
-| Carbs | 145 g | 72 g |
-| Fat | 48 g | 24 g |
+| Metric | Full recipe | Per portion |
+| --- | ---: | ---: |
+| Calories | 1302 kcal | 651 kcal |
+| Protein | 33.4 g | 16.7 g |
+| Carbs | 138.5 g | 69.2 g |
+| Fat | 68.7 g | 34.3 g |
 
-Assumes whole milk, 2 large eggs, and about 13 g raisins. Excludes frying oil, jam, nuts, and icing sugar. Values retain the supplied card's rounding.
+Assumes 150 g of egg without shells and counts all the butter. Vanilla sugar counts as sugar. Lemon zest and salt are excluded.
+
+Adapted from [Demel’s Viennese Kaiserschmarrn, shared by pastry chef Paula Hartung](https://www.servus.com/r/wiener-kaiserschmarrn-demel-rezept). The three-egg version reserves 20 g of the butter for caramelizing the torn pieces.

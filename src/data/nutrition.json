@@ -169,16 +169,16 @@
   },
   "kaiserschmarrn": {
     "perServing": {
-      "calories": 590,
-      "protein": 20,
-      "carbs": 72,
-      "fat": 24
+      "calories": 651,
+      "protein": 16.7,
+      "carbs": 69.2,
+      "fat": 34.3
     },
     "batch": {
-      "calories": 1180,
-      "protein": 40,
-      "carbs": 145,
-      "fat": 48
+      "calories": 1302,
+      "protein": 33.4,
+      "carbs": 138.5,
+      "fat": 68.7
     }
   },
   "protein-pancakes": {
