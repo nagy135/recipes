@@ -138,12 +138,14 @@
     "generatedOn": "2026-12-29",
     "card": "public/recipe-cards/kaiserschmarrn.jpg",
     "thumbnail": "public/recipe-cards/kaiserschmarrn-small.jpg",
-    "generatorOutput": "exec-240f0c13-8004-4709-ab4b-d875012c39da.png",
+    "generatorOutput": "exec-548300c9-f1fc-4d50-b406-759b2c0d9cc8.png",
     "promptFile": "assets/recipe-card-prompts.json",
-    "promptHash": "c7a712fab895aaade739e2704b72843d78dafc4dd45220cfcbb9726af67643fe",
+    "promptHash": "bbb4096729bfc0507081ee24552220e9f6da4f42e18cf5bf8aa730e1010497c7",
     "additionalPhotoDirection": "Food photo direction only, do not print this paragraph. A close-up of classic Viennese coffeehouse Kaiserschmarrn piled loosely on elegant white porcelain with a fine gilt rim on a marble café table in warm natural window light. Show irregular fork-torn, fluffy, thick pancake pieces, soft pale yellow airy interiors, mottled golden brown faces and crisp glossy caramelized butter-sugar edges dusted lightly with fine white icing sugar. No raisins, no fruit, no compote, no jam, no nuts, no syrup, no garnish, no sauce or side dishes.",
     "referencePhoto": null,
-    "contentHash": "406c1184b2b3a3445144727db095371b438852d02ab2cfcb7f003320da660b96"
+    "contentHash": "495aaf728f4b39ac3af15d02626c9b97a2549f4b502db3ddc4b15e9565dd24fb",
+    "originalGeneratorOutput": "exec-240f0c13-8004-4709-ab4b-d875012c39da.png",
+    "correctionPromptFile": "assets/card-corrections.json"
   },
   "protein-pancakes": {
     "providedBy": "user",

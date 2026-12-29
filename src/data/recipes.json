@@ -113,21 +113,21 @@
     {
       "title": "Batter",
       "items": [
-        "3 medium eggs, separated",
-        "150 g whole milk",
-        "90 g fine plain wheat flour",
-        "9 g vanilla sugar",
-        "½ tsp finely grated lemon zest",
+        "4 medium eggs, separated",
+        "200 g whole milk",
+        "120 g fine plain wheat flour",
+        "12 g vanilla sugar",
+        "⅔ tsp finely grated lemon zest",
         "1 pinch of salt",
-        "22.5 g caster sugar"
+        "30 g caster sugar"
       ]
     },
     {
       "title": "To cook and finish",
       "items": [
-        "60 g unsalted butter",
-        "22.5 g caster sugar",
-        "7.5 g icing sugar"
+        "80 g unsalted butter",
+        "30 g caster sugar",
+        "10 g icing sugar"
       ]
     }
   ],
@@ -136,10 +136,10 @@
       "title": "Instructions",
       "steps": [
         "Whisk the yolks, milk, flour, vanilla sugar and lemon zest until smooth.",
-        "Beat the whites with the salt and 22.5 g caster sugar to soft peaks. Gently fold into the batter.",
-        "Melt 40 g butter in a 28 cm frying pan over medium heat. Pour in the batter and cook until golden underneath.",
+        "Beat the whites with the salt and 30 g caster sugar to soft peaks. Gently fold into the batter.",
+        "Melt 55 g butter in a 28 cm frying pan over medium heat. Pour in the batter and cook until golden underneath.",
         "Divide into quarters, flip and cook until set. Tear into uneven pieces with two spatulas.",
-        "Clear the centre of the pan. Add the remaining 20 g butter and 22.5 g caster sugar. Once amber, toss the pieces in the caramel.",
+        "Clear the centre of the pan. Add the remaining 25 g butter and 30 g caster sugar. Once amber, toss the pieces in the caramel.",
         "Dust with icing sugar and serve immediately."
       ]
     }
@@ -148,33 +148,33 @@
   "servings": 2,
   "servingLabel": "1 portion · ½ batch",
   "assumptions": [
-    "Assumes 150 g of egg without shells and counts all the butter.",
+    "Assumes 200 g of egg without shells and counts all the butter.",
     "Vanilla sugar counts as sugar. Lemon zest and salt are excluded."
   ],
   "nutritionInputs": [
     [
       "egg",
-      150
+      200
     ],
     [
       "milk",
-      150
+      200
     ],
     [
       "flour",
-      90
+      120
     ],
     [
       "sugar",
-      54
+      72
     ],
     [
       "butter",
-      60
+      80
     ],
     [
       "icingSugar",
-      7.5
+      10
     ]
   ]
 },

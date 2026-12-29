@@ -15,7 +15,7 @@ Vite prints the local URL. `npm run build` validates the collection and creates 
 
 ## Collection
 
-All 11 original Markdown files are preserved in `recipes/`, with their photo links updated. Both flavours from `icecream.md` have their own cards. The 13th recipe is a three-egg Viennese Kaiserschmarrn adapted from Demel. Its original supplied card is archived in `assets/originals/`. The seven original photos are in `public/photos/`. Five recipes, including Kaiserschmarrn, use generated food photography.
+All 11 original Markdown files are preserved in `recipes/`, with their photo links updated. Both flavours from `icecream.md` have their own cards. The 13th recipe is a four-egg Viennese Kaiserschmarrn adapted from Demel. Its original supplied card is archived in `assets/originals/`. The seven original photos are in `public/photos/`. Five recipes, including Kaiserschmarrn, use generated food photography.
 
 The supplied protein pancake card is the 14th record, with both regular-flour and oat variants together. Each variant serves 2. The original image is preserved in `public/photos/protein-pancakes-source.png`, with its transcription in `recipes/protein-pancakes.md`. Neither cooking instructions nor nutrition were supplied on that card.
 
@@ -33,7 +33,7 @@ The supplied Raffaello protein cake card is the 15th record. Its original Slovak
 
 Values are **estimates**, calculated from ingredient weights using [USDA FoodData Central SR Legacy](https://fdc.nal.usda.gov/download-datasets/) and the [NOW Foods whole psyllium husk label](https://www.nowfoods.com/products/supplements/psyllium-husks-whole). Carbohydrate includes fibre. Energy is taken from the ingredient database, rather than reconstructed using 4/4/9 factors.
 
-Kaiserschmarrn nutrition is calculated for two equal portions, including all 60 g of butter and the icing sugar. The estimate uses 150 g of shelled eggs, counts vanilla sugar as granulated sugar, and excludes the lemon zest and salt.
+Kaiserschmarrn nutrition is calculated for two equal portions, including all 80 g of butter and the icing sugar. The estimate uses 200 g of shelled eggs, counts vanilla sugar as granulated sugar, and excludes the lemon zest and salt.
 
 Protein pancakes use `nutritionVariants` to calculate separate regular-flour and oat estimates within one record. The text view lets you select either variant and toggle between a serving and the whole two-serving batch. Both estimates assume 120 ml whole milk, USDA soy protein isolate as a protein-powder proxy, and the [Arla Skyr Natural label](https://www.arlafoods.co.uk/brands/arla-skyr/natural-450g/). Extra milk, optional vanilla, pan fat, and toppings are excluded. These assumptions are shown in the recipe; the original supplied image remains unchanged in `public/photos/`; the displayed card was reflowed to a 2:3 portrait using the built-in image generation tool. The exact reflow prompt is saved in `assets/protein-pancakes-portrait-prompt.txt`.
 
